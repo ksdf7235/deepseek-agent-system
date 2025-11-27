@@ -1,0 +1,15 @@
+[project]
+name = "deepseek-agent-system"
+version = "0.1.0"
+description = "DeepSeek-R1 Reasoning Agent System using LangGraph and Ollama"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain-core>=1.1.0",
+    "langchain-ollama>=1.0.0",
+    "langgraph>=1.0.4",
+    "pydantic>=2.12.5",
+]
+
+[project.scripts]
+deepseek-agent = "src.main:main"
